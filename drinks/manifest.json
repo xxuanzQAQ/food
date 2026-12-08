@@ -1,0 +1,2382 @@
+[
+  {
+    "brand": "蜜雪冰城",
+    "brand_slug": "mixue",
+    "slug": "ice_lemon_water",
+    "name": "冰鲜柠檬水",
+    "official_name": "冰鲜柠檬水",
+    "source_page": "https://www.mxbc.com/product_strength.html",
+    "image_url": "https://oss.mxbc.com/uploads/images/202509/4dd245e6775dafd188df1c40f1a071ed.jpg",
+    "file": "mixue/ice_lemon_water.jpg"
+  },
+  {
+    "brand": "蜜雪冰城",
+    "brand_slug": "mixue",
+    "slug": "fresh_ice_cream",
+    "name": "新鲜冰淇淋",
+    "official_name": "新鲜冰淇淋",
+    "source_page": "https://www.mxbc.com/product_strength.html",
+    "image_url": "https://oss.mxbc.com/uploads/images/202509/1f563e13d9fe33670c4a2a334fb6d219.jpg",
+    "file": "mixue/fresh_ice_cream.jpg"
+  },
+  {
+    "brand": "蜜雪冰城",
+    "brand_slug": "mixue",
+    "slug": "strawberry_shake",
+    "name": "草莓摇摇奶昔",
+    "official_name": "草莓摇摇奶昔",
+    "source_page": "https://www.mxbc.com/product_strength.html",
+    "image_url": "https://oss.mxbc.com/uploads/images/202509/ab80419390f18a850c25a6db9de8fc5c.jpg",
+    "file": "mixue/strawberry_shake.jpg"
+  },
+  {
+    "brand": "蜜雪冰城",
+    "brand_slug": "mixue",
+    "slug": "jasmine_milk_green_tea",
+    "name": "茉莉奶绿",
+    "official_name": "茉莉奶绿",
+    "source_page": "https://www.mxbc.com/product_strength.html",
+    "image_url": "https://oss.mxbc.com/uploads/images/202509/4ababb2e61ee4108f261e26acd12a176.jpg",
+    "file": "mixue/jasmine_milk_green_tea.jpg"
+  },
+  {
+    "brand": "蜜雪冰城",
+    "brand_slug": "mixue",
+    "slug": "snow_top_coffee",
+    "name": "雪王雪顶咖啡",
+    "official_name": "雪王雪顶咖啡",
+    "source_page": "https://www.mxbc.com/product_strength.html",
+    "image_url": "https://oss.mxbc.com/uploads/images/202509/c3f58df9fd24d6aaafe1a8ca59fa8ae9.jpg",
+    "file": "mixue/snow_top_coffee.jpg"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "slim_green_bottle",
+    "name": "瘦瘦小绿瓶",
+    "official_name": "瘦瘦小绿瓶",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753943504723.png",
+    "file": "naixue/slim_green_bottle.png"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "smooth_green_bottle",
+    "name": "畅畅小绿瓶",
+    "official_name": "畅畅小绿瓶",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753943954819.png",
+    "file": "naixue/smooth_green_bottle.png"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "avocado_yogurt",
+    "name": "超能牛油果酸奶昔",
+    "official_name": "超能牛油果酸奶昔",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753944010714.png",
+    "file": "naixue/avocado_yogurt.png"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "blueberry_mulberry_yogurt",
+    "name": "66颗蓝莓桑葚酸奶昔",
+    "official_name": "66颗蓝莓桑葚酸奶昔",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753944047671.png",
+    "file": "naixue/blueberry_mulberry_yogurt.png"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "mango_pomelo_yogurt",
+    "name": "杨枝甘露酸奶昔",
+    "official_name": "杨枝甘露酸奶昔",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753944082456.png",
+    "file": "naixue/mango_pomelo_yogurt.png"
+  },
+  {
+    "brand": "奈雪的茶",
+    "brand_slug": "naixue",
+    "slug": "orange_tea",
+    "name": "霸气橙子",
+    "official_name": "霸气橙子",
+    "source_page": "https://www.naixue.com/introduction",
+    "image_url": "https://trade-marketing-prod-oss.pin-dao.cn/product/1753944104997.png",
+    "file": "naixue/orange_tea.png"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "jasmine_green_milk_tea",
+    "name": "茉莉绿茶鲜奶茶",
+    "official_name": "JASMINE GREEN MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/1f7f3583-4f53-4f17-bb7c-0fa46a58bbbd.jpg",
+    "file": "chagee/jasmine_green_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "tie_guan_yin_milk_tea",
+    "name": "铁观音鲜奶茶",
+    "official_name": "TIE GUAN YIN MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/9c245da1-84c7-4754-ad9c-39eceab47054.jpg",
+    "file": "chagee/tie_guan_yin_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "glutinous_green_milk_tea",
+    "name": "糯香绿茶鲜奶茶",
+    "official_name": "GLUTINOUS GREEN MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/6e86aa08-83bd-4e50-af4b-7aec408eda5a.jpg",
+    "file": "chagee/glutinous_green_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "osmanthus_oolong_milk_tea",
+    "name": "桂花乌龙鲜奶茶",
+    "official_name": "OSMANTHUS OOLONG MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/18bd1384-cfc0-4e2d-8569-d712817947b2.jpg",
+    "file": "chagee/osmanthus_oolong_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "da_hong_pao_milk_tea",
+    "name": "大红袍鲜奶茶",
+    "official_name": "DA HONG PAO MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/2520ed40-4174-4998-ac5a-3e896945f34b.jpg",
+    "file": "chagee/da_hong_pao_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "rose_puer_milk_tea",
+    "name": "玫瑰普洱鲜奶茶",
+    "official_name": "ROSE PU'ER MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/3bf6780b-dc53-4381-806a-c272b8e0e340.jpg",
+    "file": "chagee/rose_puer_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "lapsang_souchong_black_milk_tea",
+    "name": "正山小种红茶鲜奶茶",
+    "official_name": "LAPSANG SOUCHONG BLACK MILK TEA",
+    "source_page": "https://global.chagee.com/id/en/product/fresh-milk-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20241220/533a738f-54a8-4d21-9502-3397c3932697.jpg",
+    "file": "chagee/lapsang_souchong_black_milk_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "osmanthus_oolong_tea",
+    "name": "桂花乌龙原叶茶",
+    "official_name": "OSMANTHUS OOLONG TEA",
+    "source_page": "https://global.chagee.com/id/en/product/brewed-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/id/uploads/20250305/175c848c-a115-48b2-b36f-13443b724f8c.jpg",
+    "file": "chagee/osmanthus_oolong_tea.jpg"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "glutinous_green_tea",
+    "name": "糯香绿茶",
+    "official_name": "GLUTINOUS GREEN TEA",
+    "source_page": "https://global.chagee.com/id/en/product/brewed-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20240715/5b7a6836-c97a-4390-8ef0-3fe97c83bde8.png",
+    "file": "chagee/glutinous_green_tea.png"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "tie_guan_yin",
+    "name": "铁观音原叶茶",
+    "official_name": "TIE GUAN YIN",
+    "source_page": "https://global.chagee.com/id/en/product/brewed-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20240715/132f65c0-2fc9-404f-b994-1e7e109b7fba.png",
+    "file": "chagee/tie_guan_yin.png"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "da_hong_pao",
+    "name": "大红袍原叶茶",
+    "official_name": "DA HONG PAO",
+    "source_page": "https://global.chagee.com/id/en/product/brewed-tea-series",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20240715/f7cbd65d-92ae-4477-9453-3a057ec274ae.png",
+    "file": "chagee/da_hong_pao.png"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "da_hong_pao_latte",
+    "name": "大红袍茶拿铁",
+    "official_name": "DA HONG PAO TEA LATTE",
+    "source_page": "https://global.chagee.com/id/en/product/teaspresso-latte",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20240715/a83791c3-338c-4c52-b702-efa78d0459bd.png",
+    "file": "chagee/da_hong_pao_latte.png"
+  },
+  {
+    "brand": "霸王茶姬",
+    "brand_slug": "chagee",
+    "slug": "lapsang_souchong_latte",
+    "name": "正山小种茶拿铁",
+    "official_name": "LAPSANG SOUCHONG TEA LATTE",
+    "source_page": "https://global.chagee.com/id/en/product/teaspresso-latte",
+    "image_url": "https://prod-chagee-official-vietnam.chagee.com/web/uploads/20240715/2a0e15fb-3044-44f7-820e-147b247b6e83.png",
+    "file": "chagee/lapsang_souchong_latte.png"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "mango_pomelo_sago",
+    "name": "杨枝甘露",
+    "official_name": "杨枝甘露",
+    "source_page": "https://aunteajenny.us/cn/xgc/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20251230/251230154029117.webp",
+    "file": "auntea_jenny/mango_pomelo_sago.webp"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "strawberry_daifuku",
+    "name": "超嗲草莓大福",
+    "official_name": "超嗲草莓大福",
+    "source_page": "https://aunteajenny.us/cn/xgc/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20260122/2601221S153156.webp",
+    "file": "auntea_jenny/strawberry_daifuku.webp"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "jasmine_latte",
+    "name": "浅浅清茉",
+    "official_name": "浅浅清茉",
+    "source_page": "https://aunteajenny.us/cn/cnt/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20260122/2601221Q9513X.webp",
+    "file": "auntea_jenny/jasmine_latte.webp"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "peach_oolong_latte",
+    "name": "念念桃乌",
+    "official_name": "念念桃乌",
+    "source_page": "https://aunteajenny.us/cn/cnt/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20260122/2601221QZA39.webp",
+    "file": "auntea_jenny/peach_oolong_latte.webp"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "black_glutinous_rice_milk_tea",
+    "name": "经典血糯米牛乳茶",
+    "official_name": "经典血糯米牛乳茶",
+    "source_page": "https://aunteajenny.us/cn/dnnrc/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20260122/2601221R635D6.webp",
+    "file": "auntea_jenny/black_glutinous_rice_milk_tea.webp"
+  },
+  {
+    "brand": "沪上阿姨",
+    "brand_slug": "auntea_jenny",
+    "slug": "taro_boba_milk_tea",
+    "name": "厚芋泥波波牛乳茶",
+    "official_name": "厚芋泥波波牛乳茶",
+    "source_page": "https://aunteajenny.us/cn/dnnrc/",
+    "image_url": "https://aunteajenny.us/uploads/upload/20260122/2601221R55cW.webp",
+    "file": "auntea_jenny/taro_boba_milk_tea.webp"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_7ea565748ff3",
+    "name": "焙火鸭屎香纯茶",
+    "official_name": "焙火鸭屎香纯茶",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=0",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/eb8a705f-9eea-4dd2-85e5-f72fc0bcb4ff.png",
+    "file": "ningji/ningji_7ea565748ff3.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_c6e8b58f2d28",
+    "name": "清香茉莉纯茶",
+    "official_name": "清香茉莉纯茶",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=0",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/0a167f9f-ed45-4520-849a-e982368cfb76.png",
+    "file": "ningji/ningji_c6e8b58f2d28.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_33009e152e8b",
+    "name": "白月光VC鲜柠水",
+    "official_name": "白月光VC鲜柠水",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=0",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/58d6b11c-2bb5-4d75-b714-9052d3c94453.png",
+    "file": "ningji/ningji_33009e152e8b.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_9ebb52d5204e",
+    "name": "桃桃玫瑰柠檬茶",
+    "official_name": "桃桃玫瑰柠檬茶",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=1",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/313ee756-8f9a-43c6-ad3f-05bcfa690da8.png",
+    "file": "ningji/ningji_9ebb52d5204e.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_98f3394b3ea2",
+    "name": "葡萄鸭屎香柠檬茶",
+    "official_name": "葡萄鸭屎香柠檬茶",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=1",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/2a70ec4d-123a-4fe8-b79f-610530731135.png",
+    "file": "ningji/ningji_98f3394b3ea2.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_7486b62953ae",
+    "name": "多肉荔枝柠檬茶",
+    "official_name": "多肉荔枝柠檬茶",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=1",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/bb41cbc7-fbde-4b10-8612-f2952f80d06a.png",
+    "file": "ningji/ningji_7486b62953ae.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_773d0c22ac4e",
+    "name": "岩韵乌龙轻盈乳",
+    "official_name": "岩韵乌龙轻盈乳",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=2",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/de07be6f-1289-4786-aa27-f7aa530491b7.png",
+    "file": "ningji/ningji_773d0c22ac4e.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_6456a0109e3e",
+    "name": "清香茉莉轻盈乳",
+    "official_name": "清香茉莉轻盈乳",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=2",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/138bfb61-d400-4745-b849-3b763d3d574a.png",
+    "file": "ningji/ningji_6456a0109e3e.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_d124942f0628",
+    "name": "霸道人参轻盈乳",
+    "official_name": "霸道人参轻盈乳",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=2",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/4b50dd98-acb9-4bea-82ac-3b8b53722a09.png",
+    "file": "ningji/ningji_d124942f0628.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_f827895d985b",
+    "name": "鸭屎香柠檬茶【招牌】",
+    "official_name": "鸭屎香柠檬茶【招牌】",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=3",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/fc541865-927c-4728-8b6a-5318cd55a988.png",
+    "file": "ningji/ningji_f827895d985b.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_36043a26d1c3",
+    "name": "茉莉手打柠檬茶【招牌】",
+    "official_name": "茉莉手打柠檬茶【招牌】",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=3",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/9a45af6a-728c-4a3f-a474-83deb9bdca19.png",
+    "file": "ningji/ningji_36043a26d1c3.png"
+  },
+  {
+    "brand": "柠季·柠檬茶",
+    "brand_slug": "ningji",
+    "slug": "ningji_f51195888e7e",
+    "name": "茉莉梅烦恼【首创】",
+    "official_name": "茉莉梅烦恼【首创】",
+    "source_page": "https://www.ningjitea.com/osm/h5/product?type=3",
+    "image_url": "https://www.ningjitea.com/images/upload/2025/03/14/eec0cf17-12b9-4b7b-b874-04da1a439147.png",
+    "file": "ningji/ningji_f51195888e7e.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_5efa09b823e6",
+    "name": "锦鲤红茶",
+    "official_name": "錦鯉紅茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_wpndaiz8ku.png",
+    "file": "alittle/alittle_5efa09b823e6.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_7bd2f598c501",
+    "name": "茉莉绿茶",
+    "official_name": "茉莉綠茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_bjk7t3vfiv.png",
+    "file": "alittle/alittle_7bd2f598c501.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_8202aecaecb1",
+    "name": "四季春茶",
+    "official_name": "四季春茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_jxve7nb6b9.png",
+    "file": "alittle/alittle_8202aecaecb1.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_13436938bdd5",
+    "name": "清香乌龙茶",
+    "official_name": "清香乌龙茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_nfrpp6rc76.png",
+    "file": "alittle/alittle_13436938bdd5.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_48925c066d45",
+    "name": "乌龙玛奇朵",
+    "official_name": "乌龙玛奇朵",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_i8uxkviu6k.png",
+    "file": "alittle/alittle_48925c066d45.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_bc64248d3c3b",
+    "name": "冰淇淋红茶",
+    "official_name": "冰淇淋紅茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_rrtvq9dn8y.png",
+    "file": "alittle/alittle_bc64248d3c3b.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_8060960e0461",
+    "name": "多多绿",
+    "official_name": "多多绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_nnpe6ebxk7.png",
+    "file": "alittle/alittle_8060960e0461.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_3c2c5d020069",
+    "name": "红茶玛奇朵",
+    "official_name": "红茶玛奇朵",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_hif5zbc3fg.png",
+    "file": "alittle/alittle_3c2c5d020069.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_29d421ddc5a9",
+    "name": "抹茶",
+    "official_name": "抹茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_zsneimihjs.png",
+    "file": "alittle/alittle_29d421ddc5a9.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_0f2e4f155b2b",
+    "name": "柠檬绿",
+    "official_name": "柠檬绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_s9964dy9qq.png",
+    "file": "alittle/alittle_0f2e4f155b2b.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_2597b4f2b118",
+    "name": "藏青盐冰淇凌乌龙",
+    "official_name": "藏青盐冰淇凌乌龙",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_mtqrfqt9x3.png",
+    "file": "alittle/alittle_2597b4f2b118.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_e73b708bd99d",
+    "name": "葡萄柚绿",
+    "official_name": "葡萄柚綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/pureteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_mqbk9veja5.png",
+    "file": "alittle/alittle_e73b708bd99d.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_ea4b677d9217",
+    "name": "乌龙奶茶",
+    "official_name": "乌龙奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_w7s5dyddc6.png",
+    "file": "alittle/alittle_ea4b677d9217.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_51a713e0a715",
+    "name": "四季奶青",
+    "official_name": "四季奶青",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_igihuru7wz.png",
+    "file": "alittle/alittle_51a713e0a715.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_ecded626ff4f",
+    "name": "奶茶",
+    "official_name": "奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_szmqdrve5a.png",
+    "file": "alittle/alittle_ecded626ff4f.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_2110c1d4d8b4",
+    "name": "茉莉奶绿",
+    "official_name": "茉莉奶綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_mz32e3zsk8.png",
+    "file": "alittle/alittle_2110c1d4d8b4.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_f22235766f80",
+    "name": "抹茶奶茶",
+    "official_name": "抹茶奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_3i4mbm2zve.png",
+    "file": "alittle/alittle_f22235766f80.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_29706d1d6d74",
+    "name": "薄荷奶绿",
+    "official_name": "薄荷奶綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_hwud97as4y.png",
+    "file": "alittle/alittle_29706d1d6d74.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_2a266ad1bbe9",
+    "name": "藏青盐-奶绿",
+    "official_name": "藏青盐-奶绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_9qpvzmr4m3.png",
+    "file": "alittle/alittle_2a266ad1bbe9.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_296e55a655f9",
+    "name": "阿华田",
+    "official_name": "阿華田",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/chewyseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_jmujmivxam.png",
+    "file": "alittle/alittle_296e55a655f9.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_b8ca25e7b453",
+    "name": "A2牛乳红茶",
+    "official_name": "A2牛乳红茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/tealatteseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_8agd8ht5yk.png",
+    "file": "alittle/alittle_b8ca25e7b453.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_b029b08b9ead",
+    "name": "A2牛乳绿茶",
+    "official_name": "A2牛乳绿茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/tealatteseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_kmc4chf6pi.png",
+    "file": "alittle/alittle_b029b08b9ead.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_239dbc7ffccc",
+    "name": "A2牛乳乌龙茶",
+    "official_name": "A2牛乳乌龙茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/tealatteseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_guh994kjgw.png",
+    "file": "alittle/alittle_239dbc7ffccc.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_b7e23f7728f1",
+    "name": "A2牛乳抹茶",
+    "official_name": "A2牛乳抹茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/tealatteseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_hvy83ntyrx.png",
+    "file": "alittle/alittle_b7e23f7728f1.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_f6f13928671e",
+    "name": "A2牛乳阿华田",
+    "official_name": "A2牛乳阿华田",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/tealatteseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_6z87ghs8d2.png",
+    "file": "alittle/alittle_f6f13928671e.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_7f93f2b43add",
+    "name": "芭乐奶绿",
+    "official_name": "芭乐奶绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/freshfruitseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_58sqmgdvmw.png",
+    "file": "alittle/alittle_7f93f2b43add.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_5970e9238e48",
+    "name": "奶绿装芒",
+    "official_name": "奶綠裝芒",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/freshfruitseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_w756q5w57z.png",
+    "file": "alittle/alittle_5970e9238e48.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_0c6fa490f275",
+    "name": "小珍珠奶茶",
+    "official_name": "小珍珠奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_gzmvz3zvst.png",
+    "file": "alittle/alittle_0c6fa490f275.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_6884161cc02a",
+    "name": "小珍珠奶绿",
+    "official_name": "小珍珠奶綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_p79ryh4ipe.png",
+    "file": "alittle/alittle_6884161cc02a.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_839e114c6965",
+    "name": "四季春珍波椰",
+    "official_name": "四季春珍波椰",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_qs2gfbpdcr.png",
+    "file": "alittle/alittle_839e114c6965.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_9cddbd4ba959",
+    "name": "布丁奶茶",
+    "official_name": "布丁奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_praqcxnd35.png",
+    "file": "alittle/alittle_9cddbd4ba959.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_e570e015cb62",
+    "name": "百香三重奏",
+    "official_name": "百香三重奏",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_8ws52vs6qg.png",
+    "file": "alittle/alittle_e570e015cb62.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_b4afcb1d7307",
+    "name": "波霸奶茶",
+    "official_name": "波霸奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_54axdxnh36.png",
+    "file": "alittle/alittle_b4afcb1d7307.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_b7a2bdf4b6a6",
+    "name": "波霸奶绿",
+    "official_name": "波霸奶綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_3ff5me4hxz.png",
+    "file": "alittle/alittle_b7a2bdf4b6a6.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_8d706265eddf",
+    "name": "波霸红茶",
+    "official_name": "波霸紅茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_zicqbz9ivv.png",
+    "file": "alittle/alittle_8d706265eddf.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_077ff0ac44ba",
+    "name": "波霸乌龙",
+    "official_name": "波霸乌龙",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_82c6yx2xh9.png",
+    "file": "alittle/alittle_077ff0ac44ba.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_7b9850e3bfe3",
+    "name": "波霸绿",
+    "official_name": "波霸绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_tbmn2hdks9.png",
+    "file": "alittle/alittle_7b9850e3bfe3.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_6b99a01cea8f",
+    "name": "波霸青",
+    "official_name": "波霸青",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_f2d5ny82mz.png",
+    "file": "alittle/alittle_6b99a01cea8f.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_2e9c9479fe21",
+    "name": "茶冻奶绿",
+    "official_name": "茶冻奶绿",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_j52aeq6ss7.png",
+    "file": "alittle/alittle_2e9c9479fe21.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_9f614f38b197",
+    "name": "椰冻椰奶青",
+    "official_name": "椰冻椰奶青",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_6ki9gf7cbt.png",
+    "file": "alittle/alittle_9f614f38b197.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_f57fe29d53c6",
+    "name": "椰果奶茶",
+    "official_name": "椰果奶茶",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_vfmx5rgvv4.png",
+    "file": "alittle/alittle_f57fe29d53c6.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_94c590be493d",
+    "name": "茶冻薄荷绿",
+    "official_name": "茶凍薄荷綠",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/milkteaseries/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_xsvi34cb3s.png",
+    "file": "alittle/alittle_94c590be493d.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_e5861ece2eda",
+    "name": "金桔柠檬",
+    "official_name": "金桔柠檬",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/62/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_sugujpiasu.png",
+    "file": "alittle/alittle_e5861ece2eda.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_99eea3bafd28",
+    "name": "柠檬汁",
+    "official_name": "柠檬汁",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/62/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_dmksjqnv3d.png",
+    "file": "alittle/alittle_99eea3bafd28.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_4438ebddfddf",
+    "name": "柠檬养乐多",
+    "official_name": "檸檬養樂多",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/62/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_hzbqfqg5eu.png",
+    "file": "alittle/alittle_4438ebddfddf.png"
+  },
+  {
+    "brand": "1点点",
+    "brand_slug": "alittle",
+    "slug": "alittle_5a749f033c3b",
+    "name": "杨枝甘露",
+    "official_name": "杨枝甘露",
+    "source_page": "https://www.alittle-tea.com/ourdrinks/62/",
+    "image_url": "https://www.alittle-tea.com/upload/catalog_list_pic/cnL_catalog_24J14_sdhjc3pxmw.png",
+    "file": "alittle/alittle_5a749f033c3b.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_34a6c8fa237f",
+    "name": "莓果森林",
+    "official_name": "莓果森林",
+    "source_page": "https://shuyisxc.com/m/product/index/id/32.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175047_11981.png",
+    "file": "shuyi/shuyi_34a6c8fa237f.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_903eaa532fa1",
+    "name": "踏雪不老莓",
+    "official_name": "踏雪不老莓",
+    "source_page": "https://shuyisxc.com/m/product/index/id/32.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174902_87857.png",
+    "file": "shuyi/shuyi_903eaa532fa1.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_3785c3e7029d",
+    "name": "一桶牛奶烧仙草",
+    "official_name": "一桶牛奶烧仙草",
+    "source_page": "https://shuyisxc.com/m/product/index/id/34.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174717_89127.png",
+    "file": "shuyi/shuyi_3785c3e7029d.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_c2bae182076c",
+    "name": "牛奶烧仙草",
+    "official_name": "牛奶烧仙草",
+    "source_page": "https://shuyisxc.com/m/product/index/id/34.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174648_38259.png",
+    "file": "shuyi/shuyi_c2bae182076c.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_a2efc79dfbe3",
+    "name": "生椰烧仙草",
+    "official_name": "生椰烧仙草",
+    "source_page": "https://shuyisxc.com/m/product/index/id/34.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174616_65956.png",
+    "file": "shuyi/shuyi_a2efc79dfbe3.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_d457b50e2537",
+    "name": "书亦烧仙草",
+    "official_name": "书亦烧仙草",
+    "source_page": "https://shuyisxc.com/m/product/index/id/34.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174537_44940.png",
+    "file": "shuyi/shuyi_d457b50e2537.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_8a8da94da208",
+    "name": "橙漫山茶花",
+    "official_name": "橙漫山茶花",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175403_60482.png",
+    "file": "shuyi/shuyi_8a8da94da208.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_3ea7e396134c",
+    "name": "草莓桃桃双皮奶",
+    "official_name": "草莓桃桃双皮奶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175835_69134.png",
+    "file": "shuyi/shuyi_3ea7e396134c.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_5a749f033c3b",
+    "name": "杨枝甘露",
+    "official_name": "杨枝甘露",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175747_18807.png",
+    "file": "shuyi/shuyi_5a749f033c3b.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_1a198b874713",
+    "name": "多肉西瓜椰椰",
+    "official_name": "多肉西瓜椰椰",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175713_32776.png",
+    "file": "shuyi/shuyi_1a198b874713.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_b10ec77d307b",
+    "name": "黑桑葚生椰莓莓",
+    "official_name": "黑桑葚生椰莓莓",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175638_77856.png",
+    "file": "shuyi/shuyi_b10ec77d307b.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_861b4b2232af",
+    "name": "漫野苹果",
+    "official_name": "漫野苹果",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175600_21451.png",
+    "file": "shuyi/shuyi_861b4b2232af.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_804c9722cf17",
+    "name": "漫野凤梨",
+    "official_name": "漫野凤梨",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175519_38520.png",
+    "file": "shuyi/shuyi_804c9722cf17.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_5df396096ab9",
+    "name": "柠漫山茶花",
+    "official_name": "柠漫山茶花",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175444_29664.png",
+    "file": "shuyi/shuyi_5df396096ab9.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_7a1954072dda",
+    "name": "漫野杨梅椰",
+    "official_name": "漫野杨梅椰",
+    "source_page": "https://shuyisxc.com/m/product/index/id/33.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603175335_62116.png",
+    "file": "shuyi/shuyi_7a1954072dda.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_cc072369a12e",
+    "name": "一桶水果茶",
+    "official_name": "一桶水果茶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172814_13871.png",
+    "file": "shuyi/shuyi_cc072369a12e.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_4c7790790ac2",
+    "name": "葡萄芋圆冻冻",
+    "official_name": "葡萄芋圆冻冻",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172740_14576.png",
+    "file": "shuyi/shuyi_4c7790790ac2.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_ad3a28df4a13",
+    "name": "金桔柠檬水",
+    "official_name": "金桔柠檬水",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172706_62393.png",
+    "file": "shuyi/shuyi_ad3a28df4a13.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_e5861ece2eda",
+    "name": "金桔柠檬",
+    "official_name": "金桔柠檬",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172629_49283.png",
+    "file": "shuyi/shuyi_e5861ece2eda.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_b293ad0df839",
+    "name": "多肉葡萄柠檬茶",
+    "official_name": "多肉葡萄柠檬茶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172534_51453.png",
+    "file": "shuyi/shuyi_b293ad0df839.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_d124f336ea5d",
+    "name": "薄荷曼波",
+    "official_name": "薄荷曼波",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172506_59749.png",
+    "file": "shuyi/shuyi_d124f336ea5d.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_bcb70b1d0188",
+    "name": "黑桑葚凤梨桃桃",
+    "official_name": "黑桑葚凤梨桃桃",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172400_49927.png",
+    "file": "shuyi/shuyi_bcb70b1d0188.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_edf68d343ae0",
+    "name": "漫野杨梅冰",
+    "official_name": "漫野杨梅冰",
+    "source_page": "https://shuyisxc.com/m/product/index/id/38.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603172146_17356.png",
+    "file": "shuyi/shuyi_edf68d343ae0.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_114d776595da",
+    "name": "老红糖珍珠奶茶",
+    "official_name": "老红糖珍珠奶茶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/13.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603173446_79621.png",
+    "file": "shuyi/shuyi_114d776595da.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_92db67e7ab8a",
+    "name": "招牌芋圆奶绿",
+    "official_name": "招牌芋圆奶绿",
+    "source_page": "https://shuyisxc.com/m/product/index/id/13.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603173411_53267.png",
+    "file": "shuyi/shuyi_92db67e7ab8a.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_a1f45feec3a0",
+    "name": "幽兰乌龙",
+    "official_name": "幽兰乌龙",
+    "source_page": "https://shuyisxc.com/m/product/index/id/14.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603173759_79317.png",
+    "file": "shuyi/shuyi_a1f45feec3a0.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_2110c1d4d8b4",
+    "name": "茉莉奶绿",
+    "official_name": "茉莉奶绿",
+    "source_page": "https://shuyisxc.com/m/product/index/id/14.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603173721_45467.png",
+    "file": "shuyi/shuyi_2110c1d4d8b4.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_29706d1d6d74",
+    "name": "薄荷奶绿",
+    "official_name": "薄荷奶绿",
+    "source_page": "https://shuyisxc.com/m/product/index/id/14.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603173644_37175.png",
+    "file": "shuyi/shuyi_29706d1d6d74.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_3eb4cdcb5d81",
+    "name": "幽兰乌龙纯茶",
+    "official_name": "幽兰乌龙纯茶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/15.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174331_83017.png",
+    "file": "shuyi/shuyi_3eb4cdcb5d81.png"
+  },
+  {
+    "brand": "书亦烧仙草",
+    "brand_slug": "shuyi",
+    "slug": "shuyi_d2bad5f4216d",
+    "name": "烟雨茉莉纯茶",
+    "official_name": "烟雨茉莉纯茶",
+    "source_page": "https://shuyisxc.com/m/product/index/id/15.html",
+    "image_url": "https://shuyisxc.com/Uploads/image/20250603/s1_20250603174256_33118.png",
+    "file": "shuyi/shuyi_d2bad5f4216d.png"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_993ee1c500db",
+    "name": "生椰拿铁",
+    "official_name": "Coconut Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/6030dd8f-08e0-423f-b1fe-e9020f91d151.jpg",
+    "file": "luckin/luckin_993ee1c500db.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_7c116fc6e2ee",
+    "name": "丝绒拿铁",
+    "official_name": "Velvet Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/b395b11e-1df8-4e3a-ba2c-6904a4b35881.jpg",
+    "file": "luckin/luckin_7c116fc6e2ee.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_75ec87135746",
+    "name": "小黄油拿铁",
+    "official_name": "Little Butter Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/a6fc4502-374d-44f3-9267-77dc161b5a46.jpg",
+    "file": "luckin/luckin_75ec87135746.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_860f5cbf805e",
+    "name": "厚乳拿铁",
+    "official_name": "Creamy Dreamy Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/f87739a7-9578-47f9-8c90-56a8a2187ee3.jpg",
+    "file": "luckin/luckin_860f5cbf805e.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_414fb6531961",
+    "name": "香草厚乳拿铁",
+    "official_name": "Vanilla Flavored Creamy Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/5100ea95-a0cf-45a6-9a09-832c8f195b0e.jpg",
+    "file": "luckin/luckin_414fb6531961.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_0d00dd16d1d9",
+    "name": "生椰丝绒拿铁",
+    "official_name": "Coconut Velvet Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/signature-lattes",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/09ed6d71-cea0-42d6-b85f-568f951fa1a2.jpg",
+    "file": "luckin/luckin_0d00dd16d1d9.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_5776091916f1",
+    "name": "美式咖啡",
+    "official_name": "Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/5abfe4cb-20d7-4192-b7f9-b7a5fec6fd4e.jpg",
+    "file": "luckin/luckin_5776091916f1.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_d269382b8480",
+    "name": "加浓美式",
+    "official_name": "Extra Strong Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/1874e70e-1442-4481-93e9-2535a46854a1.jpg",
+    "file": "luckin/luckin_d269382b8480.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_343da43da2a0",
+    "name": "拿铁",
+    "official_name": "Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/6311403d-f6b0-4e1f-8f6a-6491a850129e.jpg",
+    "file": "luckin/luckin_343da43da2a0.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_7bde52071b49",
+    "name": "焦糖玛奇朵",
+    "official_name": "Caramel Macchiato",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/8265e9de-3729-4acf-a4f1-e27c771f521a.jpg",
+    "file": "luckin/luckin_7bde52071b49.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_f389f580c0ff",
+    "name": "澳瑞白",
+    "official_name": "Flat White",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/c00b5c4c-9125-47e0-8624-d0e46da8d1ca.jpg",
+    "file": "luckin/luckin_f389f580c0ff.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_5c6660e2d490",
+    "name": "摩卡",
+    "official_name": "Caffe Mocha",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/db3a22b4-d255-4140-ba70-8360697e73f2.jpg",
+    "file": "luckin/luckin_5c6660e2d490.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_306ca19d3aec",
+    "name": "卡布奇诺",
+    "official_name": "Cappuccino",
+    "source_page": "https://www.luckincoffee.com/cn/menu/barista-coffee",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/28d5c1be-9ebc-454b-b28e-a1ad02299f97.jpg",
+    "file": "luckin/luckin_306ca19d3aec.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_6b22c61f4543",
+    "name": "橙香美式",
+    "official_name": "Orange Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/fruity-americano",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/58c109a4-b46c-49f8-815e-aeada3a4982a.jpg",
+    "file": "luckin/luckin_6b22c61f4543.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_5882aa02a947",
+    "name": "西柚美式",
+    "official_name": "Pomelo Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/fruity-americano",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/2238cfb1-b9ff-4cd0-9d8f-b1741be6d04f.jpg",
+    "file": "luckin/luckin_5882aa02a947.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_134ba6987d8a",
+    "name": "苹果气泡美式",
+    "official_name": "Apple Fizzy Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/fruity-americano",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/72cf3536-4573-4d56-a962-7beefe7525a4.jpg",
+    "file": "luckin/luckin_134ba6987d8a.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_4c538aaf9a95",
+    "name": "葡萄气泡美式",
+    "official_name": "Grape Fizzy Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/fruity-americano",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/d2b561d9-0ac4-4d87-bfad-2eb11667ce3e.jpg",
+    "file": "luckin/luckin_4c538aaf9a95.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_773c6c959524",
+    "name": "耶加雪菲美式",
+    "official_name": "Yirgacheffe Americano",
+    "source_page": "https://www.luckincoffee.com/cn/menu/single-origin-espresso",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/4631bb2e-0424-4993-b104-23f79e580539.jpg",
+    "file": "luckin/luckin_773c6c959524.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_1286e7008167",
+    "name": "耶加雪菲拿铁",
+    "official_name": "Yirgacheffe Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/single-origin-espresso",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/4820668c-27c0-4734-98fe-145d8fd54cd9.jpg",
+    "file": "luckin/luckin_1286e7008167.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_e52f4b21da68",
+    "name": "耶加雪菲澳瑞白",
+    "official_name": "Yirgacheffe Flat White",
+    "source_page": "https://www.luckincoffee.com/cn/menu/single-origin-espresso",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/71b5fcf6-7feb-48c4-96f5-51919b9ccb46.jpg",
+    "file": "luckin/luckin_e52f4b21da68.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_1d1f994809cf",
+    "name": "抹茶拿铁",
+    "official_name": "Matcha Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/matcha",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/500a0b56-9200-4675-b381-b85b93bc6aa5.jpg",
+    "file": "luckin/luckin_1d1f994809cf.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_d925c0044878",
+    "name": "抹茶燕麦拿铁",
+    "official_name": "Matcha Oat Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/matcha",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/62d12d86-14b9-4118-a412-61bf552e91f9.jpg",
+    "file": "luckin/luckin_d925c0044878.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_1fa1be2c4a8d",
+    "name": "生椰抹茶拿铁",
+    "official_name": "Coconut Matcha Latte",
+    "source_page": "https://www.luckincoffee.com/cn/menu/matcha",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/f830d8ab-319b-449e-827c-b9febe9972ae.jpg",
+    "file": "luckin/luckin_1fa1be2c4a8d.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_34bb5336eca1",
+    "name": "抹茶冰沙",
+    "official_name": "Matcha Frappe",
+    "source_page": "https://www.luckincoffee.com/cn/menu/matcha",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/75d7a7a5-8450-4d04-95ee-ce965f57d61b.jpg",
+    "file": "luckin/luckin_34bb5336eca1.jpg"
+  },
+  {
+    "brand": "瑞幸咖啡",
+    "brand_slug": "luckin",
+    "slug": "luckin_3451c77bba40",
+    "name": "茉莉抹茶冰沙",
+    "official_name": "Matcha Jasmine Frappe",
+    "source_page": "https://www.luckincoffee.com/cn/menu/matcha",
+    "image_url": "https://ilucky-fe-outside-oss-prod.luckincdn.com/iadmin/9fc49470-a03c-45d3-b22f-83c8cd8c682d.jpg",
+    "file": "luckin/luckin_3451c77bba40.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_ee05168c72ee",
+    "name": "月见山茶",
+    "official_name": "月见山茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811144229.jpg",
+    "file": "moqi/moqi_ee05168c72ee.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_e73761a77887",
+    "name": "桂子霜白",
+    "official_name": "桂子霜白",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811154190.jpg",
+    "file": "moqi/moqi_e73761a77887.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_d52b1445449f",
+    "name": "白玉栖桂",
+    "official_name": "白玉栖桂",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811144180.jpg",
+    "file": "moqi/moqi_d52b1445449f.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_baff07644dbe",
+    "name": "芋桂玲珑",
+    "official_name": "芋桂玲珑",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811144685.jpg",
+    "file": "moqi/moqi_baff07644dbe.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_93083bb4121c",
+    "name": "清荷摇月",
+    "official_name": "清荷摇月",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811154699.jpg",
+    "file": "moqi/moqi_93083bb4121c.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_fd4192dc9a56",
+    "name": "栀子妍绿",
+    "official_name": "栀子妍绿",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811144703.jpg",
+    "file": "moqi/moqi_fd4192dc9a56.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_d91e71a09ab0",
+    "name": "柚柚莫吉托",
+    "official_name": "柚柚莫吉托",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/202310811164685.jpg",
+    "file": "moqi/moqi_d91e71a09ab0.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_201a5f38ff73",
+    "name": "龙眼奶茶",
+    "official_name": "龙眼奶茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/龙眼奶茶.jpg",
+    "file": "moqi/moqi_201a5f38ff73.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_82fa5d25ce8b",
+    "name": "龙眼奶冻",
+    "official_name": "龙眼奶冻",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/龙眼奶冻.jpg",
+    "file": "moqi/moqi_82fa5d25ce8b.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_5d00d0be0693",
+    "name": "满杯江南",
+    "official_name": "满杯江南",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/满杯江南.jpg",
+    "file": "moqi/moqi_5d00d0be0693.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_c843fde4d71c",
+    "name": "糯米粽香",
+    "official_name": "糯米粽香",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/糯米粽香.jpg",
+    "file": "moqi/moqi_c843fde4d71c.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_7a0d2eda4f49",
+    "name": "糯米粽香芒椰",
+    "official_name": "糯米粽香芒椰",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/糯米粽香芒椰.jpg",
+    "file": "moqi/moqi_7a0d2eda4f49.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_71a3d9a823e3",
+    "name": "葡萄奶冻",
+    "official_name": "葡萄奶冻",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/葡萄奶冻.jpg",
+    "file": "moqi/moqi_71a3d9a823e3.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_06310972cc25",
+    "name": "手作嫩仙草",
+    "official_name": "手作嫩仙草",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/手作嫩仙草.jpg",
+    "file": "moqi/moqi_06310972cc25.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_00531469b5a7",
+    "name": "桃夭奶茶",
+    "official_name": "桃夭奶茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/桃夭奶茶.jpg",
+    "file": "moqi/moqi_00531469b5a7.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_945ec42604ed",
+    "name": "芋圆桂花乌龙奶茶",
+    "official_name": "芋圆桂花乌龙奶茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/芋圆桂花乌龙奶茶.jpg",
+    "file": "moqi/moqi_945ec42604ed.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_fd8b8c57079d",
+    "name": "芋圆山茶碧螺春奶茶",
+    "official_name": "芋圆山茶碧螺春奶茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/芋圆山茶碧螺春奶茶.jpg",
+    "file": "moqi/moqi_fd8b8c57079d.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_8b9c410c1712",
+    "name": "芋圆鲜芋牛乳",
+    "official_name": "芋圆鲜芋牛乳",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/芋圆鲜芋牛乳.jpg",
+    "file": "moqi/moqi_8b9c410c1712.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_f7a1a256064e",
+    "name": "云雾知麻薯",
+    "official_name": "云雾知麻薯",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/naicha/云雾知麻薯.jpg",
+    "file": "moqi/moqi_f7a1a256064e.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_1bc12db0abc8",
+    "name": "芝士杨梅饮",
+    "official_name": "芝士杨梅饮",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/芝士杨梅饮.jpg",
+    "file": "moqi/moqi_1bc12db0abc8.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_20748c2c5e37",
+    "name": "芝士荔枝",
+    "official_name": "芝士荔枝",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/芝士荔枝.jpg",
+    "file": "moqi/moqi_20748c2c5e37.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_68a34274692a",
+    "name": "原叶柠檬红茶",
+    "official_name": "原叶柠檬红茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/原叶柠檬红茶.jpg",
+    "file": "moqi/moqi_68a34274692a.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_e4d15bc813fc",
+    "name": "椰香龙眼冰淇淋",
+    "official_name": "椰香龙眼冰淇淋",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/椰香龙眼冰淇淋.jpg",
+    "file": "moqi/moqi_e4d15bc813fc.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_3e578a506b5f",
+    "name": "杨枝甘露清妍版",
+    "official_name": "杨枝甘露清妍版",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/杨枝甘露清妍版.jpg",
+    "file": "moqi/moqi_3e578a506b5f.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_11b051d6caed",
+    "name": "杨梅冰冰茶",
+    "official_name": "杨梅冰冰茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/杨梅冰冰茶.jpg",
+    "file": "moqi/moqi_11b051d6caed.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_c2911980299c",
+    "name": "生椰龙眼冰",
+    "official_name": "生椰龙眼冰",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/生椰龙眼冰.jpg",
+    "file": "moqi/moqi_c2911980299c.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_46ee52e4f137",
+    "name": "山茶芝士莓",
+    "official_name": "山茶芝士莓",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/山茶芝士莓.jpg",
+    "file": "moqi/moqi_46ee52e4f137.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_619f8dfc1944",
+    "name": "山茶惹青提",
+    "official_name": "山茶惹青提",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/山茶惹青提.jpg",
+    "file": "moqi/moqi_619f8dfc1944.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_d5a0f57674d9",
+    "name": "山茶青提冰淇淋",
+    "official_name": "山茶青提冰淇淋",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/山茶青提冰淇淋.jpg",
+    "file": "moqi/moqi_d5a0f57674d9.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_54eaeabc991d",
+    "name": "山茶莓莓冰淇淋",
+    "official_name": "山茶莓莓冰淇淋",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/山茶莓莓冰淇淋.jpg",
+    "file": "moqi/moqi_54eaeabc991d.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_dc550440a116",
+    "name": "山茶不知莓",
+    "official_name": "山茶不知莓",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/山茶不知莓.jpg",
+    "file": "moqi/moqi_dc550440a116.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_2c78f76909c6",
+    "name": "柠檬红茶",
+    "official_name": "柠檬红茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/柠檬红茶.jpg",
+    "file": "moqi/moqi_2c78f76909c6.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_02aab89de15e",
+    "name": "柠檬多多",
+    "official_name": "柠檬多多",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/柠檬多多.jpg",
+    "file": "moqi/moqi_02aab89de15e.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_b6ae52116b07",
+    "name": "莓莓桑葚",
+    "official_name": "莓莓桑葚",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/莓莓桑葚.jpg",
+    "file": "moqi/moqi_b6ae52116b07.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_377d767a7cc2",
+    "name": "海盐荔枝轻乳茶",
+    "official_name": "海盐荔枝轻乳茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/海盐荔枝轻乳茶.jpg",
+    "file": "moqi/moqi_377d767a7cc2.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_7f7606247b9f",
+    "name": "浮生芝士问青提",
+    "official_name": "浮生芝士问青提",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/浮生芝士问青提.jpg",
+    "file": "moqi/moqi_7f7606247b9f.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_ea726b6f7505",
+    "name": "浮生山茶引青提",
+    "official_name": "浮生山茶引青提",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/浮生山茶引青提.jpg",
+    "file": "moqi/moqi_ea726b6f7505.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_03f7baefc87d",
+    "name": "浮生山茶莓",
+    "official_name": "浮生山茶莓",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/浮生山茶莓.jpg",
+    "file": "moqi/moqi_03f7baefc87d.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_492f2817e808",
+    "name": "浮生莓莓车厘子",
+    "official_name": "浮生莓莓车厘子",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/浮生莓莓车厘子.jpg",
+    "file": "moqi/moqi_492f2817e808.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_9738be1500e1",
+    "name": "浮生莓莓茶",
+    "official_name": "浮生莓莓茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/浮生莓莓茶.jpg",
+    "file": "moqi/moqi_9738be1500e1.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_807a897d372f",
+    "name": "翡翠柠檬绿",
+    "official_name": "翡翠柠檬绿",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/翡翠柠檬绿.jpg",
+    "file": "moqi/moqi_807a897d372f.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_f9661f04c091",
+    "name": "多肉桃桃",
+    "official_name": "多肉桃桃",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/多肉桃桃.jpg",
+    "file": "moqi/moqi_f9661f04c091.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_6c4f9b263d42",
+    "name": "多肉莓莓车厘子",
+    "official_name": "多肉莓莓车厘子",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/多肉莓莓车厘子.jpg",
+    "file": "moqi/moqi_6c4f9b263d42.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_d1a89ec79c41",
+    "name": "多肉荔枝",
+    "official_name": "多肉荔枝",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/多肉荔枝.jpg",
+    "file": "moqi/moqi_d1a89ec79c41.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_1cb7b4bb2b68",
+    "name": "超级西瓜杯",
+    "official_name": "超级西瓜杯",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/超级西瓜杯.jpg",
+    "file": "moqi/moqi_1cb7b4bb2b68.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_f9098973f279",
+    "name": "爆柠桑葚",
+    "official_name": "爆柠桑葚",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/xianguo/爆柠桑葚.jpg",
+    "file": "moqi/moqi_f9098973f279.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_e3d9395d81b7",
+    "name": "四季青",
+    "official_name": "四季青",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/四季青.jpg",
+    "file": "moqi/moqi_e3d9395d81b7.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_b23e01ec5d2d",
+    "name": "龙眼蜂蜜绿",
+    "official_name": "龙眼蜂蜜绿",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/龙眼蜂蜜绿.jpg",
+    "file": "moqi/moqi_b23e01ec5d2d.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_b312b0d1f026",
+    "name": "红妍语茶",
+    "official_name": "红妍语茶",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/红妍语茶.jpg",
+    "file": "moqi/moqi_b312b0d1f026.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_4f6ca8f1bc85",
+    "name": "桂花乌龙",
+    "official_name": "桂花乌龙",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/桂花乌龙.jpg",
+    "file": "moqi/moqi_4f6ca8f1bc85.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_2cdf822834d6",
+    "name": "豆乳红妍",
+    "official_name": "豆乳红妍",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/豆乳红妍.jpg",
+    "file": "moqi/moqi_2cdf822834d6.jpg"
+  },
+  {
+    "brand": "茉沏",
+    "brand_slug": "moqi",
+    "slug": "moqi_94b48cddd315",
+    "name": "茉莉绿妍",
+    "official_name": "茉莉绿妍",
+    "source_page": "https://www.moqi-tea.com/product/",
+    "image_url": "https://www.moqi-tea.com/UpFiles/product/cha/202247151714671.jpg",
+    "file": "moqi/moqi_94b48cddd315.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong1",
+    "name": "玉生青提",
+    "official_name": "玉生青提",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong1.jpg",
+    "file": "molan/molan_oolong1.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong2",
+    "name": "见山青提",
+    "official_name": "见山青提",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong2.jpg",
+    "file": "molan/molan_oolong2.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong3",
+    "name": "西州甜瓜",
+    "official_name": "西州甜瓜",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong3.jpg",
+    "file": "molan/molan_oolong3.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong4",
+    "name": "瑶池蜜桃",
+    "official_name": "瑶池蜜桃",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong4.jpg",
+    "file": "molan/molan_oolong4.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong5",
+    "name": "兰印澄塘",
+    "official_name": "兰印澄塘",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong5.jpg",
+    "file": "molan/molan_oolong5.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong6",
+    "name": "菩提",
+    "official_name": "菩提",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong6.jpg",
+    "file": "molan/molan_oolong6.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong7",
+    "name": "喜上菩提",
+    "official_name": "喜上菩提",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong7.jpg",
+    "file": "molan/molan_oolong7.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_oolong8",
+    "name": "虞美人",
+    "official_name": "虞美人",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/oolong/oolong8.jpg",
+    "file": "molan/molan_oolong8.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_wakeup1",
+    "name": "桃露",
+    "official_name": "桃露",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/wakeup/wakeup1.jpg",
+    "file": "molan/molan_wakeup1.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_wakeup2",
+    "name": "袖下春",
+    "official_name": "袖下春",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/wakeup/wakeup2.jpg",
+    "file": "molan/molan_wakeup2.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_wakeup3",
+    "name": "夕照",
+    "official_name": "夕照",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/wakeup/wakeup3.jpg",
+    "file": "molan/molan_wakeup3.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_wakeup4",
+    "name": "淀沙青",
+    "official_name": "淀沙青",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/wakeup/wakeup4.jpg",
+    "file": "molan/molan_wakeup4.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_wakeup5",
+    "name": "观隐乌龙",
+    "official_name": "观隐乌龙",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/wakeup/wakeup5.jpg",
+    "file": "molan/molan_wakeup5.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_quince1",
+    "name": "冻顶",
+    "official_name": "冻顶",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/quince/quince1.jpg",
+    "file": "molan/molan_quince1.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_quince2",
+    "name": "玫间",
+    "official_name": "玫间",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/quince/quince2.jpg",
+    "file": "molan/molan_quince2.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian1",
+    "name": "青屏之茉",
+    "official_name": "青屏之茉",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian1.jpg",
+    "file": "molan/molan_qingnian1.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian2",
+    "name": "茉上惊雪",
+    "official_name": "茉上惊雪",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian2.jpg",
+    "file": "molan/molan_qingnian2.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian3",
+    "name": "夕岚",
+    "official_name": "夕岚",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian3.jpg",
+    "file": "molan/molan_qingnian3.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian4",
+    "name": "百花春柚",
+    "official_name": "百花春柚",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian4.jpg",
+    "file": "molan/molan_qingnian4.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian5",
+    "name": "柚上百花",
+    "official_name": "柚上百花",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian5.jpg",
+    "file": "molan/molan_qingnian5.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian6",
+    "name": "玫瑰拂地",
+    "official_name": "玫瑰拂地",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian6.jpg",
+    "file": "molan/molan_qingnian6.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian7",
+    "name": "苔原春",
+    "official_name": "苔原春",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian7.jpg",
+    "file": "molan/molan_qingnian7.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_qingnian8",
+    "name": "海苔龙井酥",
+    "official_name": "海苔龙井酥",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/qingnian/qingnian8.jpg",
+    "file": "molan/molan_qingnian8.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_goodfruit1",
+    "name": "喜乐无间",
+    "official_name": "喜乐无间",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/goodfruit/goodfruit1.jpg",
+    "file": "molan/molan_goodfruit1.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_goodfruit2",
+    "name": "一池浮花",
+    "official_name": "一池浮花",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/goodfruit/goodfruit2.jpg",
+    "file": "molan/molan_goodfruit2.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_goodfruit3",
+    "name": "常乐",
+    "official_name": "常乐",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/goodfruit/goodfruit3.jpg",
+    "file": "molan/molan_goodfruit3.jpg"
+  },
+  {
+    "brand": "东方墨蘭",
+    "brand_slug": "molan",
+    "slug": "molan_goodfruit4",
+    "name": "粉黛",
+    "official_name": "粉黛",
+    "source_page": "https://www.molantea.com/product/",
+    "image_url": "https://cdn.molantea.com/upload/img_06_23/product_detail/goodfruit/goodfruit4.jpg",
+    "file": "molan/molan_goodfruit4.jpg"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "幽兰拿铁",
+    "official_name": "幽兰拿铁",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "声声乌龙",
+    "official_name": "声声乌龙",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "桃花坞",
+    "official_name": "桃花坞",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "一问三不栀",
+    "official_name": "一问三不栀",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "白了少年头",
+    "official_name": "白了少年头",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "茶颜悦色",
+    "brand_slug": "chayan_yuese",
+    "slug": "chayan_yuese_poster",
+    "name": "浮云沉香",
+    "official_name": "浮云沉香",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-d2f167db.png",
+    "file": "chayan_yuese/chayan_yuese_poster.png"
+  },
+  {
+    "brand": "鸳央咖啡",
+    "brand_slug": "yuanyang_coffee",
+    "slug": "yuanyang_coffee_poster",
+    "name": "空山新雨后",
+    "official_name": "空山新雨后",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/yy-banner-f69c385c.png",
+    "file": "yuanyang_coffee/yuanyang_coffee_poster.png"
+  },
+  {
+    "brand": "鸳央咖啡",
+    "brand_slug": "yuanyang_coffee",
+    "slug": "yuanyang_coffee_poster",
+    "name": "事宽则圆",
+    "official_name": "事宽则圆",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/yy-banner-f69c385c.png",
+    "file": "yuanyang_coffee/yuanyang_coffee_poster.png"
+  },
+  {
+    "brand": "鸳央咖啡",
+    "brand_slug": "yuanyang_coffee",
+    "slug": "yuanyang_coffee_poster",
+    "name": "伯牙桂",
+    "official_name": "伯牙桂",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/yy-banner-f69c385c.png",
+    "file": "yuanyang_coffee/yuanyang_coffee_poster.png"
+  },
+  {
+    "brand": "鸳央咖啡",
+    "brand_slug": "yuanyang_coffee",
+    "slug": "yuanyang_coffee_poster",
+    "name": "庄周梦蝶",
+    "official_name": "庄周梦蝶",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/yy-banner-f69c385c.png",
+    "file": "yuanyang_coffee/yuanyang_coffee_poster.png"
+  },
+  {
+    "brand": "鸳央咖啡",
+    "brand_slug": "yuanyang_coffee",
+    "slug": "yuanyang_coffee_poster",
+    "name": "葡萄美酒夜光追",
+    "official_name": "葡萄美酒夜光追",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/yy-banner-f69c385c.png",
+    "file": "yuanyang_coffee/yuanyang_coffee_poster.png"
+  },
+  {
+    "brand": "古德墨柠",
+    "brand_slug": "gude_moning",
+    "slug": "gude_moning_poster",
+    "name": "玫瑰油切青柠冰博克",
+    "official_name": "玫瑰油切青柠冰博克",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-c240f737.png",
+    "file": "gude_moning/gude_moning_poster.png"
+  },
+  {
+    "brand": "古德墨柠",
+    "brand_slug": "gude_moning",
+    "slug": "gude_moning_poster",
+    "name": "高山茉莉青柠轻轻乳",
+    "official_name": "高山茉莉青柠轻轻乳",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-c240f737.png",
+    "file": "gude_moning/gude_moning_poster.png"
+  },
+  {
+    "brand": "古德墨柠",
+    "brand_slug": "gude_moning",
+    "slug": "gude_moning_poster",
+    "name": "玫瑰油切古典青柠茶",
+    "official_name": "玫瑰油切古典青柠茶",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-c240f737.png",
+    "file": "gude_moning/gude_moning_poster.png"
+  },
+  {
+    "brand": "古德墨柠",
+    "brand_slug": "gude_moning",
+    "slug": "gude_moning_poster",
+    "name": "高山茉莉青柠冰博克",
+    "official_name": "高山茉莉青柠冰博克",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-c240f737.png",
+    "file": "gude_moning/gude_moning_poster.png"
+  },
+  {
+    "brand": "古德墨柠",
+    "brand_slug": "gude_moning",
+    "slug": "gude_moning_poster",
+    "name": "高山茉莉古典青柠茶",
+    "official_name": "高山茉莉古典青柠茶",
+    "source_page": "https://www.cyystea.com/family/list",
+    "image_url": "https://www.cyystea.com/assets/image/drink-c240f737.png",
+    "file": "gude_moning/gude_moning_poster.png"
+  }
+]
